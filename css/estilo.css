@@ -1,0 +1,197 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+.cabecalho{
+    background-color: #ebf7fc;
+    display: flex;
+    justify-content: space-around;
+    align-content: center;
+    font-family: Arial;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;  /*tirar a bolinha de lista/tópicos */
+    gap: 20px; /*espaçamento*/
+}
+
+.btnAvaliacao{
+    background-color: deeppink;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    width: 120px;
+    height: 27px;
+}
+
+.banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px; /*espaçamento da margin*/
+    background-color: #e0def6;
+    font-family: Arial;
+}
+
+.tituloBanner{
+    color: deeppink;
+    font-size: 40px;
+}
+
+.subtituloBanner{
+    font-weight: normal;
+    font-family: "Dubai Light";
+}
+
+.btnBanner{
+    background-color: deeppink;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    width: 250px;
+    height: 30px;
+}
+
+.cachorroBanner img{
+    width: 500px;
+    opacity: 0.47; /* 47% transparente */
+}
+
+.bemVindo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+    gap: 20px;
+    font-family: Arial;
+}
+
+.fundotexto1,
+.fundotexto2{
+    width: 40%;
+}
+
+.fundotexto1 h4{
+    color: deeppink;
+}
+
+.beneficios{
+    background-color: #f7f8ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.fundoBeneficios{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 90%;
+}
+
+.beneficios1 img{
+    border-radius: 50%;
+    width: 100px;
+}
+
+.beneficios2 img{
+    border-radius: 50%;
+    width: 100px;
+}
+
+.beneficios3 img{
+    border-radius: 50%;
+    width: 100px;
+}
+
+.beneficios1,
+.beneficios2,
+.beneficios3{
+    text-align: center;
+    color: deeppink;
+    font-family: Arial;
+}
+
+.titulobeneficios{
+    color: deeppink;
+    font-size: 40px;
+    font-family: Arial;
+}
+
+.beneficios p{
+    font-family: Arial;
+}
+
+.botaoEnviar{
+    background-color: deeppink;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    width: 250px;
+    height: 30px;
+}
+
+.formulario{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: Arial;
+}
+
+.fundoformulario{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 70%;
+}
+
+.avaliacao{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.fundoavaliacao{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+}
+
+
+
+
+
+.avaliacao input{
+    width: 200px;
+    height: 40px;
+    border-radius: 15px;
+    border-color: #cecece;
+    box-shadow: 2px 3px 2px #cecece;
+}
+.btnFormAvaliacao{
+    background-color: deeppink;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    width: 120px;
+    margin-top: 20px
+}
+
+.rodape{}
+    display:flex
